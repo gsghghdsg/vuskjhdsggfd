@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tragedia Familiar Digital</title>
+    <style>
+        :root {
+            --primary-color: #2d3436;
+            --accent-color: #0984e3;
+            --bg-color: #f5f6fa;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            padding: 40px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #d63031; /* Un rojo elegante para el drama */
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1rem;
+            color: #636e72;
+            margin-bottom: 30px;
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .btn-recover {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-recover:hover {
+            transform: scale(1.05);
+            background-color: #0773c5;
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #b2bec3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="icon">💻❌</div>
+        <h1>¡Tragedia Informática!</h1>
+        <p>
+            Mi hermana acaba de cometer el crimen del siglo: 
+            <strong>le cerró todas las pestañas</strong> del navegador a mi papá. 
+            Años de investigación, recibos sin guardar y videos en pausa han desaparecido 
+            en un solo clic de "Cerrar ventana".
+        </p>
+        
+        <a href="#" class="btn-recover" onclick="alert('Ojalá Ctrl+Shift+T funcionara para la paciencia de papá...')">
+            Intentar recuperar la paz
+        </a>
+
+        <div class="footer-note">
+            Basado en hechos reales. Ninguna pestaña sobrevivió.
+        </div>
+    </div>
+
+</body>
+</html>
